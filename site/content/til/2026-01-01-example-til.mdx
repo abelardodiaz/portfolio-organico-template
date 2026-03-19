@@ -1,0 +1,35 @@
+---
+title: "Ejemplo: Como usar este template de TIL"
+slug: 2026-01-01-example-til
+category: general
+stack: [markdown, next.js]
+date: 2026-01-01
+---
+
+## Contexto
+
+Este es un ejemplo de entrada TIL (Today I Learned). Cada archivo `.mdx` en `content/til/` se convierte automaticamente en una pagina.
+
+## Lo que aprendi
+
+El frontmatter YAML al inicio del archivo define los metadatos:
+- `title` - Titulo de la entrada
+- `slug` - URL slug (generalmente igual al nombre del archivo sin extension)
+- `category` - Categoria para agrupar entradas
+- `stack` - Tecnologias relacionadas
+- `date` - Fecha de publicacion
+
+## Ejemplo
+
+Para crear una nueva entrada TIL, puedes usar el script Python:
+
+```bash
+python tools/til_entry.py --title "Mi nueva leccion" --category python --stack python,fastapi
+```
+
+O simplemente crear un archivo `.mdx` en `site/content/til/` con el formato correcto.
+
+## Referencias
+
+- [Next.js MDX](https://nextjs.org/docs/app/building-your-application/configuring/mdx)
+- [gray-matter](https://github.com/jonschlinkert/gray-matter)
